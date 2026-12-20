@@ -1,15 +1,15 @@
 ## Hi, I'm Kewal Shah <img src = "https://i.imgur.com/fC5kTqm.gif" width = 30px>
 <p>
-  <a href="https://github.com/DenverCoder1/readme-typing-svg"><img src="https://readme-typing-svg.herokuapp.com?&font=IBM+Plex+Sans&color=abcdef&size=20&lines=Welcome+to+my+GitHub+Profile!;Cybersecurity+Focused+Network+Engineer;CompTIA+Network%2B+%26+Security%2B+Certified;Builder+of+Things+That+Don%27t+Exist+Yet" /></a>
+  <a href="https://github.com/DenverCoder1/readme-typing-svg"><img src="https://readme-typing-svg.herokuapp.com?&font=IBM+Plex+Sans&color=abcdef&size=20&lines=Welcome+to+my+GitHub+Profile!;Cybersecurity+Focused+Network+Engineer;CompTIA+Network%2B+%26+Security%2B+Certified;Open+to+SOC+%2F+Security+Analyst+Roles;Builder+of+Things+That+Don%27t+Exist+Yet" /></a>
 </p>
 <br>
 
 <p>
-Network Engineer with hands-on experience securing real-world infrastructure, and two internships at Rashtriya Raksha University building computer vision systems for defence applications. Certified CompTIA Network+ (814/900) and Security+ (789/900).
+Network Engineer (1.5 years) with hands-on experience securing real-world infrastructure, now moving into security analysis, and two internships at Rashtriya Raksha University building computer vision systems for defence applications. Certified CompTIA Network+ (814/900) and Security+ (789/900).
 
-I learn by building. Not tutorials, not courses - I build things, break them, and figure out why they broke. That's produced a Raspberry Pi 5 pentesting cyberdeck (CIPHER), a complete embedded device shipped in 7 days from scratch (Countdown Timer V1), and a drone surveillance system presented to the Airport Authority of India. If I don't understand something, I build a version of it until I do.
+I learn by building. I build things, break them, and figure out why they broke. That's produced a Raspberry Pi 5 pentesting cyberdeck (CIPHER), a complete embedded device shipped in 7 days from scratch, taking me from zero CAD experience to a finished, printed product (Countdown Timer V1), and a drone surveillance system presented to the Airport Authority of India. If I don't understand something, I build a version of it until I do.
 
-Currently deepening my cybersecurity background through homelab projects, wireless security assessments, and whatever I can take apart next.
+Open to entry-level SOC / Security Analyst, VAPT and IoT/Network security roles. Currently deepening my cybersecurity background through hands-on practice on my own Kali setup, and whatever I can take apart next.
 </p>
 
 <p align="center">
@@ -22,16 +22,6 @@ Currently deepening my cybersecurity background through homelab projects, wirele
   </a>
 </p>
 
-<!--
-<p align="center">
-  <img
-    src="https://komarev.com/ghpvc/?username=smitvidja&label=Profile%20Views&color=2EA3F2&style=flat"
-    alt="profile views"
-    width="130"
-  />
-</p>
--->
-
 ## Certifications <img src = "https://i.imgur.com/wqRJqY9.gif" width = 35px>
 
 <div>
@@ -43,7 +33,10 @@ Currently deepening my cybersecurity background through homelab projects, wirele
   </a><br>
   <a href="https://www.netacad.com/" target="_blank">
     <img alt="Linux Unhatched" src="https://img.shields.io/badge/Cisco-Linux_Unhatched-1BA0D7?style=for-the-badge&logo=cisco&logoColor=white">
-  </a>
+  </a><br>
+  <img alt="NFSU Multimedia Forensics" src="https://img.shields.io/badge/NFSU-Multimedia_Forensics_in_Crime_Investigation-6A5ACD?style=for-the-badge">
+  <br>
+  <img alt="DeepLearning.AI Neural Networks and Deep Learning" src="https://img.shields.io/badge/DeepLearning.AI-Neural_Networks_%26_Deep_Learning-FF6F00?style=for-the-badge">
 </div>
 
 
@@ -75,15 +68,27 @@ Currently deepening my cybersecurity background through homelab projects, wirele
   <a href="https://www.kali.org/" target="_blank">
     <img alt="Kali Linux" src="https://img.shields.io/badge/Kali_Linux-557C94?style=for-the-badge&logo=kali-linux&logoColor=white">
   </a>
-  <a href="https://tails.boum.org/" target="_blank">
-    <img alt="Tails OS" src="https://img.shields.io/badge/Tails_OS-56347C?style=for-the-badge&logo=tails&logoColor=white">
-  </a>
   <a href="https://www.linux.org/" target="_blank">
     <img alt="Linux" src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black">
   </a>
   <a href="https://www.microsoft.com/en-us/windows" target="_blank">
     <img alt="Windows" src="https://img.shields.io/badge/Windows-0078D6?style=for-the-badge&logo=windows&logoColor=white">
   </a>
+    <a href="https://batocera.org/" target="_blank">
+    <img alt="Batocera" src="https://img.shields.io/badge/Batocera-E5007D?style=for-the-badge&logoColor=white">
+  </a>
+</div><br>
+
+**Networking**
+<div>
+  <img alt="TCP/IP" src="https://img.shields.io/badge/TCP%2FIP-1F4E79?style=for-the-badge">
+  <img alt="DNS and DHCP" src="https://img.shields.io/badge/DNS_%7C_DHCP-1F4E79?style=for-the-badge">
+  <img alt="Subnetting" src="https://img.shields.io/badge/Subnetting-1F4E79?style=for-the-badge">
+  <img alt="VLAN" src="https://img.shields.io/badge/VLAN-1F4E79?style=for-the-badge">
+  <img alt="ACL" src="https://img.shields.io/badge/ACL-1F4E79?style=for-the-badge">
+  <img alt="VPN" src="https://img.shields.io/badge/VPN-1F4E79?style=for-the-badge">
+  <img alt="NAT" src="https://img.shields.io/badge/NAT-1F4E79?style=for-the-badge">
+  <img alt="Managed and PoE Switches" src="https://img.shields.io/badge/Managed_%26_PoE_Switches-1F4E79?style=for-the-badge">
 </div><br>
 
 **Security Tools**
@@ -97,8 +102,8 @@ Currently deepening my cybersecurity background through homelab projects, wirele
   <a href="https://www.metasploit.com/" target="_blank">
     <img alt="Metasploit" src="https://img.shields.io/badge/Metasploit-2596CD?style=for-the-badge&logo=metasploit&logoColor=white">
   </a>
-  <a href="https://www.aircrack-ng.org/" target="_blank">
-    <img alt="Aircrack-ng" src="https://img.shields.io/badge/Aircrack--ng-333333?style=for-the-badge&logoColor=white">
+  <a href="https://github.com/derv82/wifite2" target="_blank">
+    <img alt="Wifite" src="https://img.shields.io/badge/Wifite-8B0000?style=for-the-badge&logoColor=white">
   </a>
   <a href="https://www.virtualbox.org/" target="_blank">
     <img alt="VirtualBox" src="https://img.shields.io/badge/VirtualBox-183A61?style=for-the-badge&logo=virtualbox&logoColor=white">
@@ -118,9 +123,6 @@ Currently deepening my cybersecurity background through homelab projects, wirele
   </a>
   <a href="https://en.wikipedia.org/wiki/C_(programming_language)" target="_blank">
     <img alt="C" src="https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=black">
-  </a>
-  <a href="https://en.wikipedia.org/wiki/HTML5" target="_blank">
-    <img alt="HTML5" src="https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white">
   </a>
 </div><br>
 
@@ -166,6 +168,12 @@ Currently deepening my cybersecurity background through homelab projects, wirele
 <a href="https://github.com/" target="_blank">
     <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
 </a>
+<a href="https://www.anthropic.com/claude-code" target="_blank">
+    <img src="https://img.shields.io/badge/Claude_Code-D97757?style=for-the-badge&logo=anthropic&logoColor=white" alt="Claude Code"/>
+</a>
+<a href="https://openai.com/codex/" target="_blank">
+    <img src="https://img.shields.io/badge/Codex-412991?style=for-the-badge&logo=openai&logoColor=white" alt="Codex"/>
+</a>
 </div><br>
 
 **Hardware & CAD**
@@ -181,7 +189,7 @@ Currently deepening my cybersecurity background through homelab projects, wirele
 </a>
 </div><br>
 
-**Creative**
+**Creative & Productivity**
 <div>
 <a href="https://www.adobe.com/in/products/photoshop.html" target="_blank">
     <img src="https://img.shields.io/badge/adobe%20photoshop-%2331A8FF.svg?style=for-the-badge&logo=adobe%20photoshop&logoColor=white" alt="Adobe-Photoshop"/>
@@ -189,21 +197,11 @@ Currently deepening my cybersecurity background through homelab projects, wirele
 <a href="https://www.adobe.com/in/products/premiere.html" target="_blank">
     <img src="https://img.shields.io/badge/Adobe%20Premiere%20Pro-9999FF.svg?style=for-the-badge&logo=Adobe%20Premiere%20Pro&logoColor=white" alt="Adobe-Premiere-Pro"/>
 </a>
-<a href="https://www.adobe.com/in/products/animate.html" target="_blank">
-    <img src="https://img.shields.io/badge/Adobe%20Animate-FF0000?style=for-the-badge&logo=adobe&logoColor=white" alt="Adobe-Animate"/>
-</a>
 <a href="https://www.canva.com/" target="_blank">
     <img src="https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white" alt="Canva"/>
 </a>
-</div><br>
-
-**Productivity**
-<div>
 <a href="https://www.notion.so/" target="_blank">
     <img src="https://img.shields.io/badge/Notion-000000?style=for-the-badge&logo=notion&logoColor=white" alt="Notion"/>
-</a>
-<a href="https://discord.com/" target="_blank">
-    <img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord"/>
 </a>
 <a href="https://workspace.google.com/" target="_blank">
     <img src="https://img.shields.io/badge/Google%20Workspace-4285F4?style=for-the-badge&logo=google&logoColor=white" alt="Google Workspace"/>
